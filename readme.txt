@@ -1,1 +1,1 @@
-linha alterada na branch main
+versao da branch qa/conflito-teste
