@@ -25,3 +25,15 @@
   3. Preencher o campo "Senha" com uma senha incorreta.
   4. Clicar no botao "Entrar".
 - **Resultado esperado:** O sistema nao autentica o usuario, mantem na tela de login e exibe uma mensagem clara informando que e-mail ou senha sao invalidos.
+
+## CT-03: Login com campos obrigatorios vazios
+- **Objetivo:** Validar que o sistema impede o envio do formulario e alerta o usuario quando os campos de e-mail e senha estao vazios.
+- **Pre-condicao:** O usuario deve estar na tela de login.
+- **Dados de teste:**
+  - E-mail: `(vazio)`
+  - Senha: `(vazio)`
+- **Passos:**
+  1. Acessar a tela de login.
+  2. Deixar os campos "E-mail" e "Senha" em branco.
+  3. Clicar no botao "Entrar".
+- **Resultado esperado:** O sistema nao permite o login, mantem o usuario na tela atual e exibe uma mensagem de validacao informando que os campos de e-mail e senha sao obrigatorios.
