@@ -16,3 +16,5 @@ Repositório dedicado aos meus estudos e prática de **Quality Assurance (QA)** 
 
 ---
 *Em construção — próximos passos incluem técnicas de teste de software e versão bilíngue (PT/EN).*
+
+---
