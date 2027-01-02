@@ -22,3 +22,28 @@ O sistema deve manter o usuário na tela de login e exibir uma mensagem clara in
 
 ### Evidência
 *(Em um projeto real, aqui você anexaria o link de um print ou vídeo mostrando a tela branca.)*
+
+---
+
+## BUG-02: Erro de digitação no botão "Esqueci minha senha"
+- **Caso de Teste relacionado:** Validação visual da tela de login
+- **Severidade:** Baixa
+- **Prioridade:** Alta
+- **Ambiente:** Navegador Google Chrome (Desktop) / Ambiente de Testes
+- **Status:** Aberto
+
+### Descrição
+Na tela de login, o botão de recuperação de senha está funcionando normalmente, mas exibe o texto incorreto *"Esqueci minha semha"* (com **m** no lugar de **n**).
+
+### Passos para reproduzir
+1. Acessar a tela de login.
+2. Observar o texto exibido no botão/link de recuperação de senha abaixo do campo "Senha".
+
+### Resultado atual
+O texto é exibido como *"Esqueci minha semha"*.
+
+### Resultado esperado
+O texto deve ser exibido corretamente como *"Esqueci minha senha"*.
+
+### Evidência
+*(Em um projeto real, aqui você anexaria um print destacando o erro de ortografia.)*
